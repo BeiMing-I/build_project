@@ -3,8 +3,8 @@ name: Multi-repository Code Metrics Scan
 on:
   workflow_dispatch:
   schedule:
-    # Daily 01:00 Beijing Time (UTC+8) -> 17:00 UTC previous day
-    - cron: '0 17 * * *'
+    # Daily 01:07 Beijing Time (UTC+8) -> 17:07 UTC previous day (off-peak minute)
+    - cron: '7 17 * * *'
 
 permissions:
   contents: read
